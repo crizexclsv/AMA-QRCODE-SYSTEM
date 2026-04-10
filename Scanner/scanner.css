@@ -1,0 +1,186 @@
+/* =============================================================
+   scanner.css — QR scanner UI styles
+   AMACC QR Scanner System
+   ============================================================= */
+
+body {
+    overflow-y: hidden;
+    min-height: 100vh;
+    background: url('bg.jpg') no-repeat center center / cover;
+    background-attachment: fixed;
+    background: linear-gradient(to right, #490003d5 10%, #da141ad5 50%, #e2dada 100%);
+}
+
+/* ----- Page title ----- */
+.page-title {
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    margin-top: -20px;
+    text-align: center;
+    text-shadow: 0 1px 3px rgba(2, 2, 2, 0.918);
+    letter-spacing: -0.01em;
+    padding-top: 10px;
+}
+
+/* ----- Scanner card ----- */
+.scanner-wrapper {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.18),
+        0 2px 8px rgba(0, 0, 0, 0.10);
+    background: #111;
+    /* Transition so it re-centers smoothly when nav opens */
+    transition: max-width 0.45s ease;
+}
+
+/* html5-qrcode overrides — make the video fill the wrapper cleanly */
+#reader {
+    width: 100% !important;
+    height: 380px !important;
+    background: #000;
+    overflow: hidden;
+}
+
+#reader > div {
+    width: 100% !important;
+}
+
+/* Scan region */
+#reader__scan_region {
+    width: 100% !important;
+    height: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden;
+    line-height: 0;
+}
+
+/* Hide the default corner-box image from the library */
+#reader__scan_region > img {
+    display: none !important;
+}
+
+/* Live video feed */
+#reader__scan_region video {
+    width: 100% !important;
+    height: 100% !important;
+    display: block !important;
+    object-fit: cover;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Library dashboard bar (camera select, start/stop button) */
+#reader__dashboard {
+    width: 100% !important;
+    background: #1a1a1a;
+    padding: 8px 12px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#reader__dashboard_section_swaplink,
+#reader__dashboard_section_csr span {
+    color: #fa6060 !important;
+    font-size: 13px;
+}
+
+/* ----- Result display ----- */
+#result {
+    margin-top: 20px;
+    padding: 14px 22px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 10px;
+    min-height: 52px;
+    font-size: 1rem;
+    font-weight: 500;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    max-width: 480px;
+    width: 100%;
+    word-break: break-all;
+    text-align: center;
+    color: #2d2d2d;
+    transition: background 0.3s ease, color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#result.success {
+    background: rgba(39, 174, 96, 0.15);
+    color: #1a6e3c;
+    border: 1px solid rgba(39, 174, 96, 0.3);
+}
+
+#result.error {
+    background: rgba(231, 76, 60, 0.12);
+    color: #922b21;
+    border: 1px solid rgba(231, 76, 60, 0.25);
+}
+
+.result-icon {
+    font-size: 1.1rem;
+    opacity: 0.55;
+    flex-shrink: 0;
+}
+
+/* ----- Register button ----- */
+.register-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 13px 28px;
+    background: #e63535;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    box-shadow: 0 4px 14px rgba(220, 50, 50, 0.35);
+    transition:
+        background 0.25s ease,
+        transform  0.2s ease,
+        box-shadow 0.25s ease;
+}
+
+.register-btn:hover {
+    background: #c0392b;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(192, 57, 43, 0.45);
+}
+
+.register-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(192, 57, 43, 0.3);
+}
+
+/* ----- Responsive ----- */
+@media (max-width: 600px) {
+    .page-title {
+        font-size: 1.4rem;
+        padding-top: 50px; /* avoid hamburger overlap */
+    }
+
+    .scanner-wrapper {
+        max-width: 100%;
+        border-radius: 10px;
+    }
+
+    #reader {
+        height: 300px !important;
+    }
+
+    .register-btn {
+        padding: 11px 22px;
+        font-size: 0.9rem;
+    }
+}

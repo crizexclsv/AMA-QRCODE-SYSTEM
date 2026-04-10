@@ -1,0 +1,108 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #ffffff 0%, #fa3333 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: #000000;
+}
+ 
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #cf3737;
+}
+
+.form-container { 
+    max-width: 80%;
+    width: 50%;
+    margin: 50px auto; 
+    padding: 20px; 
+    border: 1px solid #c9c4c4; 
+    background-color: #ffffff;
+    border-radius: 10px; 
+}
+
+.form-group { 
+    margin-bottom: 15px; 
+}
+
+label {
+    display: block; 
+    margin-bottom: 5px; 
+    font-weight: bold; 
+}
+
+input, select { 
+    width: 100%; 
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 10px; 
+    box-sizing: border-box; 
+    color: #333;
+}
+
+button { 
+    display: block;
+    margin: 0 auto;
+    background: #cf3737; 
+    color: white; 
+    padding: 12px 20px; 
+    border: none; 
+    border-radius: 50px; 
+    cursor: pointer;
+    width: 50%; 
+    font-size: 16px; 
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+button:hover { 
+    background: #b32d2d; 
+}
+
+.message { 
+    padding: 10px; 
+    margin: 10px 0; 
+    border-radius: 4px; 
+}
+
+.success { 
+    background: #d4edda; 
+    color: #155724; 
+    border: 1px solid #c3e6cb; 
+}
+
+.error { 
+    background: #f8d7da; 
+    color: #721c24; 
+    border: 1px solid #f5c6cb; 
+}
+
+a {
+    width: 30%;
+    display: inline-block;
+    background: #cf3737;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+     text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+a:hover {
+    background: #b32d2d;
+}
