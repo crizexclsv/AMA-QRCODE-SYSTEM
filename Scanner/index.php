@@ -20,7 +20,7 @@ include '../table_system/conn.php';
     <input type="checkbox" id="menu-toggle">
     <label for="menu-toggle" class="toggle" aria-label="Open menu">
         <span class="top_line"></span>
-        <span class="middle_line"></span>   
+        <span class="middle_line"></span>
         <span class="bottom_line"></span>
     </label>
 
@@ -32,25 +32,22 @@ include '../table_system/conn.php';
                     <a href="#" class="toggle-submenu">
                         <span class="material-symbols-outlined">table</span>
                         Tables
-
-
-
-                       <span class="material-symbols-outlined">chevron_right</span>
+                        <span class="material-symbols-outlined">chevron_right</span>
                     </a>
                     <ul class="submenu">
                         <li>
                             <a href="../table_system/todaystable.php">
-                               <span class="material-symbols-outlined">list</span>
+                                <span class="material-symbols-outlined">list</span>
                                 Today's Logins
                             </a>
                         </li>
                     </ul>
                 </li>
-                
+
                 <li>
-                    <a href="http://localhost/phpmyadmin/">
-                    <span class="material-symbols-outlined">database</span> 
-                    Database Admin
+                    <a href="http://localhost/phpmyadmin/schoolsystemdb" target="_blank">
+                        <span class="material-symbols-outlined">database</span>
+                        Database Admin
                     </a>
                 </li>
             </ul>
@@ -73,7 +70,7 @@ include '../table_system/conn.php';
         </a>
     </div>
 
-    <script src="scanner.js" defer></script>
+    <script src="scanner.js"></script>
 
 </body>
 </html>
